@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11100e" />
+    <meta
+      name="description"
+      content="A little corner of the Pokémon universe, collected in gold."
+    />
+    <title>Gilded — A Pokémon Card Collection</title>
+    <link rel="preconnect" href="https://raw.githubusercontent.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Gilded home">
+        <span class="wordmark-mark" aria-hidden="true">✳</span>
+        <span>gilded<span class="wordmark-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#collection">Collection</a>
+        <a class="nav-link" href="#about">The feeling</a>
+      </nav>
+      <a class="header-cta" href="#collection">
+        <span class="cta-sparkle" aria-hidden="true">✦</span>
+        Explore the cards
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> A collection of little wonders</div>
+          <h1>Some things<br />just <em>shine.</em></h1>
+          <p>
+            A love letter to the Pokémon we grew up with — reimagined as
+            luminous, golden treasures.
+          </p>
+          <a class="hero-link" href="#collection">
+            Wander through the collection <span aria-hidden="true">↘</span>
+          </a>
+        </div>
+        <div class="hero-art" aria-label="Featured golden Pikachu card">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="hero-star star-a" aria-hidden="true">✦</span>
+          <span class="hero-star star-b" aria-hidden="true">✧</span>
+          <span class="hero-star star-c" aria-hidden="true">✦</span>
+          <div class="hero-card">
+            <div class="hero-card-inner">
+              <span class="hero-card-number">NO. 025</span>
+              <img
+                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                alt="Pikachu"
+              />
+              <div class="hero-card-caption">
+                <span>THE ORIGINAL SPARK</span>
+                <strong>Pikachu</strong>
+              </div>
+            </div>
+          </div>
+          <div class="floating-note"><span>✦</span> forever a favorite</div>
+        </div>
+        <div class="hero-footnote"><span>01 — 12</span><span>THE GILDED SERIES</span></div>
+      </section>
+
+      <section class="collection-section" id="collection">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> Handpicked with love</div>
+            <h2>The collection<span class="gold-dot">.</span></h2>
+          </div>
+          <p class="collection-intro">A few familiar faces, wearing their finest.</p>
+        </div>
+
+        <div class="collection-toolbar">
+          <div class="filters" role="group" aria-label="Filter by Pokémon type">
+            <button class="filter-chip active" type="button" data-filter="all">All cards <span>12</span></button>
+            <button class="filter-chip" type="button" data-filter="fire">Fire</button>
+            <button class="filter-chip" type="button" data-filter="water">Water</button>
+            <button class="filter-chip" type="button" data-filter="grass">Grass</button>
+            <button class="filter-chip" type="button" data-filter="electric">Electric</button>
+            <button class="filter-chip favorites-filter" type="button" data-filter="favorites"><span aria-hidden="true">♡</span> Favorites</button>
+          </div>
+          <div class="toolbar-right">
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="card-search" type="search" placeholder="Find a Pokémon..." aria-label="Search Pokémon" />
+            </label>
+            <label class="sort-select">
+              <span class="visually-hidden">Sort cards</span>
+              <select id="card-sort" aria-label="Sort cards">
+                <option value="number">Sort: Pokédex</option>
+                <option value="name">Sort: A to Z</option>
+                <option value="hp">Sort: HP</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="card-grid" id="card-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">✧</span>
+          <h3>No treasures found</h3>
+          <p>Try a different name or filter to keep exploring.</p>
+          <button type="button" id="reset-filters">Show all cards</button>
+        </div>
+        <div class="collection-footer">
+          <span>Showing <strong id="visible-count">12</strong> of 12 little wonders</span>
+          <span class="footer-flourish" aria-hidden="true">✳ &nbsp; ✦ &nbsp; ✳</span>
+        </div>
+      </section>
+
+      <section class="closing-note">
+        <span class="closing-star" aria-hidden="true">✦</span>
+        <p>Keep a little magic close.</p>
+        <span class="closing-subtitle">MADE FOR THE LOVE OF THE GAME</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#"><span class="wordmark-mark" aria-hidden="true">✳</span><span>gilded<span class="wordmark-period">.</span></span></a>
+      <span>A fan-made celebration of Pokémon.</span>
+      <span>Made with a little extra sparkle <span class="footer-heart">♥</span></span>
+    </footer>
+
+    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-name">
+      <button class="dialog-close" type="button" aria-label="Close details">×</button>
+      <div class="dialog-content" id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>
